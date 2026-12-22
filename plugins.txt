@@ -12,5 +12,7 @@
 # ── 我們自己的插件 ──
 https://github.com/moldkey/dsh-deepseekbase
 
+octer-ads-dsh
+
 # ── 以下由生成器自動同步（勿手動編輯此段以下）──
 # AUTO-SYNCED-FROM deepseekbase.com/data/plugins.json
